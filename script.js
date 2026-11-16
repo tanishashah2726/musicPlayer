@@ -24,7 +24,6 @@ const songs = [
     {name: 'what happens now?', artist: 'Drod', src: 'songs/whatHappensNow.mp3'},
     {name: 'Loverboy', artist: 'A-Wall', src: 'songs/loverboy.mp3'},
     {name: 'I Saw Your Face', artist: 'Malcolm Todd', src: 'songs/ISawYourFace.mp3'}
-
 ];
 
 let songIndex = 0;
