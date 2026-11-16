@@ -21,7 +21,10 @@ const songs = [
     {name: 'Sunflower', artist: 'Post Malone', src: 'songs/sunflower.mp3'},
     {name: 'Cicada', artist: 'Good Kid', src: 'songs/Cicada.mp3'},
     {name: 'stupid song', artist: 'Olivia Rodrigo', src: 'songs/stupidSong.mp3'},
-    {name: 'what happens now?', artist: 'Drod', src: 'songs/whatHappensNow.mp3'}
+    {name: 'what happens now?', artist: 'Drod', src: 'songs/whatHappensNow.mp3'},
+    {name: 'Loverboy', artist: 'A-Wall', src: 'songs/loverboy.mp3'},
+    {name: 'I Saw Your Face', artist: 'Malcolm Todd', src: 'songs/ISawYourFace.mp3'}
+
 ];
 
 let songIndex = 0;
